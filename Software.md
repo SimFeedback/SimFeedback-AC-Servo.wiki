@@ -80,8 +80,8 @@ _**Rumble(all)**_ Data like RPM will be available on all 4 actuators as vibratio
 _**Example Effect and description of Values**_ 
 
 ![Heave](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/HeaveEffect.png)
-* **Adding a dot to the graph  -> Double Click anywhere into the graph
-* **Remove a dot in the graph  -> Hold shift while clicking on the dots you wanna remove, press del on your keyboard
+* **Adding a dot to the graph**  -> Double Click anywhere into the graph
+* **Remove a dot in the graph**  -> Hold shift while clicking on the dots you wanna remove, press del on your keyboard
 * **Linear** - if checked its a lot rougher :)
 * **Name** - Name of the Effect (Heave)
 * **Telemetry Key** - Choose the Key which will be used to create the Effect  (VertAccel)
