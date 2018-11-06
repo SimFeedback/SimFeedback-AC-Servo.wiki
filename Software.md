@@ -89,3 +89,7 @@ _**Example Effect and description of Values**_
 * **Controller ID.** - Controller # used 
 * **Intensity** - Value give by the Intesity Slider
 
+## Expert Mode
+![Sliders Expert Mode](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ExpertSliders.png)
+
+
