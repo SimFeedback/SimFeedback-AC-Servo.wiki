@@ -94,7 +94,8 @@ _**Example Effect and description of Values**_
 
 * **Intensity** - Raise or lower the overall intenstity for every effect ..it amplifies the incoming data 
 * **Smoothness** - if checked, Raise or lower the overall smoothness for every effect. Not checked, not smoothing ..
-* **Acceleration** - Value defines how much steps needed to go from min Speed to Max Speed,_**more to the left -> faster !**_
+* **Acceleration** - Value defines how much steps needed to go from min Speed to Max Speed_**more to the left -> FASTER**_
 * **Min Speed** - Minimum Speed with which the acceleration begins  
 * **Max Speed** - Maximum Speed when the acceleration reached the target
 
+If Acceleration 100 it needs 100 steps to get to max speed, If 50 it needs 50 steps ...  
