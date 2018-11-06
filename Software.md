@@ -93,8 +93,9 @@ _**Example Effect and description of Values**_
 ![Sliders Expert Mode](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ExpertSliders.png)
 
 * **Intensity** - Raise or lower the overall intenstity for every effect ..it amplifies the incoming data 
-* **Smoothness** - if checked, Raise or lower the overall smoothness for every effect. Not checked, not smoothing ..
-* **Acceleration** - Value defines how much steps to go from min Speed to max Speed **more to the left -> FASTER**
+* **Smoothness** - if checked, Raise or lower the overall smoothness for every effect. Not checked -> no smoothing ..
+* **Acceleration** - Value defines how much steps to go from min Speed to max Speed 
+**more to the left -> FASTER**
 * **Min Speed** - Minimum Speed with which the acceleration begins  
 * **Max Speed** - Maximum Speed when the acceleration reached the target
 
