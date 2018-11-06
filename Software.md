@@ -70,7 +70,9 @@ _**Heave Effect**_ All four Actuators go synced up or down at the same time
 
 _**Pitch Effect**_ The two actuators in front go down (up) and the 2 in the back go up (down). Used in Pitch and Surge.
 
-_**Roll Effect**_ The two actuators on the left go down (up) and the 2 on the right go up (down). Used in Roll / Sway / Traction loss
+_**Roll Effect**_ The two actuators on the left go down (up) and the 2 on the right go up (down). Used in Roll / Sway
+
+_**Traction Loss Effect**_ The two actuators on the left go down (up) and the 2 on the right go up (down). Used in Traction loss, some special behaviour on coming back ...
 
 _**Rumble(all)**_ Data like RPM will be available on all 4 actuators as vibrations 
 
