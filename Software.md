@@ -16,7 +16,8 @@ Step on every corner and then they will roll down if you are not sure if they ar
 ### **_Flashing the Arduino_**
 1. First you have to flash a supplied Hex file to the Arduino which can communicate with the software 
 2. Choose correct com port and click Firmware
-3. Browse to the hex file which you want flash (for example ACServo_Leonardo_00_08_02.hex in the Firmware Folder) and press upload
+2a. Browse to the hex file which you want flash (for example ACServo_Leonardo_00_08_02.hex in the Firmware Folder) 
+3. press upload
 
 ![Flashing Arduino](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/Flashard.png)
 
@@ -26,7 +27,11 @@ Step on every corner and then they will roll down if you are not sure if they ar
 ***
 
 ## Profiles Tab
-
+***
+> **WICHTIG / IMPORTANT**  
+Since we have no centering through search and get alarms its necessary that the actuators are complete down.
+Step on every corner and then they will roll down if you are not sure if they are.
+***
 ### **_START/ STOP Button_**
 
 If you have read and finished the setup things you should be able to startup the actuators. Press the START button and they will go to center position if everything is good :) 
@@ -84,7 +89,7 @@ _**Example Effect and description of Values**_
 * **Max. Power** - Range of values given by the simulation. Here 0 to 3g
 * **Power Interval** - Interval which Position is divided (0,25)
 * **Enabled** - if true -> then enabled 
-* **Mute** - nevermind
+* **Mute** - If you like to see realtime data but have no motion, enable the effect and mute it 
 * **Smoothing** - Value given by the smoothing Slider
 * **Controller ID.** - Controller # used 
 * **Intensity** - Value give by the Intesity Slider
