@@ -19,6 +19,9 @@ Nothing to configure, will work out of the box.
 
 Source Code is available [here](https://github.com/SimFeedback/SimFeedback-AC-Servo/tree/master/Src/ACTelemetryProvider).
 
+
+***
+
 ### iRacing (360hz) standard telemtry provider
 
 Edit app.ini in C:\Users\USERNAME\Documents\iRacing.
@@ -27,6 +30,9 @@ Edit app.ini in C:\Users\USERNAME\Documents\iRacing.
 
 `irsdkLog360Hz=1                         	; Log some telemetry at 360 Hz rather than at 60 Hz`
 
+
+***
+
 ### iRacing (60hz) provided by JamesClonk  
 https://github.com/JamesClonk/iR60TelemetryProvider
 
@@ -34,6 +40,8 @@ https://github.com/JamesClonk/iR60TelemetryProvider
 
 `irsdkLog360Hz=0                         	; Log some telemetry at 360 Hz rather than at 60 Hz`
 
+
+***
 
 ### Project Cars
 
@@ -46,10 +54,15 @@ Select Shared Memory "Project CARS 2"
 ![Project Cars Setup 1](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/Project%20CARS%202-2.png)
 
 
+***
+
 ### Dirt Rally
 Edit hardware_settings_config.xml  in C:\Users\USERNAME\Documents\my games\DiRT Rally\hardwaresettings.
 
 `<udp enabled="true" extradata="3" ip="127.0.0.1" port="20777" delay="1" />`
+
+
+***
 
 ### RFactor 2
 Rfactor 2 needs a game plugin to be installed.
