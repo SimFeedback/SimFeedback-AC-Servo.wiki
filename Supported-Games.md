@@ -14,6 +14,8 @@ Btw do you know, you can write your own [TelemetryProvider](./TelemetryProvider)
 
 ## Game Setup Instructions
 
+***
+
 ### Assetto Corsa (Competizione)
 Nothing to configure, will work out of the box.
 
