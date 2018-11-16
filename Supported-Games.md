@@ -2,7 +2,7 @@ SimFeedback supports the following games:
 
 * Assetto Corsa Competizione
 * Assetto Corsa
-* iRacing
+* iRacing (360hz)
 * Project Cars 1 and 2
 * Dirt Rally
 * RaceRoom
@@ -18,14 +18,21 @@ Nothing to configure, will work out of the box.
 
 Source Code is available [here](https://github.com/SimFeedback/SimFeedback-AC-Servo/tree/master/Src/ACTelemetryProvider).
 
-### iRacing 
+### iRacing (360hz) standard telemtry provider
 
 Edit app.ini in C:\Users\USERNAME\Documents\iRacing.
-
 
 `irsdkEnableMem=1                        	; enable memory based telemetry`
 
 `irsdkLog360Hz=1                         	; Log some telemetry at 360 Hz rather than at 60 Hz`
+
+### iRacing (60hz) provided by JamesClonk  
+https://github.com/JamesClonk/iR60TelemetryProvider
+
+`irsdkEnableMem=1                        	; enable memory based telemetry`
+
+`irsdkLog360Hz=0                         	; Log some telemetry at 360 Hz rather than at 60 Hz`
+
 
 ### Project Cars
 
