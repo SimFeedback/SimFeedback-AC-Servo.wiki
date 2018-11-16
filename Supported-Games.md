@@ -3,6 +3,7 @@ SimFeedback supports the following games:
 * Assetto Corsa Competizione
 * Assetto Corsa
 * iRacing (360hz)
+* iRacing (60hz) by JamesClonk
 * Project Cars 1 and 2
 * Dirt Rally
 * RaceRoom
