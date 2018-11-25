@@ -40,7 +40,7 @@ Configure the Servo drivers by using these [settings](./AC-Servo-Settings)
 
 Install [SimFeedback](./SimFeedback)
 
-Learn how to activate a Profile for your game and to start the Motion output.
+Learn how to activate a Profile for your game and to start the Motion output, see our [Video tutorials](./Video-Tutorials).
 
 Test the motor with the Servo driver attached to the Motion Controller (do not attach the motor to the actuator!).
 
