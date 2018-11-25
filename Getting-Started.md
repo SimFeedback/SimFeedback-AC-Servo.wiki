@@ -24,6 +24,8 @@ Finally, the “Servo Driver” will drive the motor.
 
 ## First things first
 
+Please check first our [known Issues page](./Known-Issues).
+
 You need to get all the items listed on our [Shopping List](./Shopping-List)
 
 Next get the [STL files](./STL-Files) from the repo
