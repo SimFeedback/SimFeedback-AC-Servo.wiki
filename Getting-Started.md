@@ -36,7 +36,7 @@ Start to build the [electronics](./Electronics)
 
 [Test the motors](./Motor-Test) by connecting them to the Servo Driver.
 
-Configure the Servo drivers by using this [settings](./AC-Servo-Settings)
+Configure the Servo drivers by using these [settings](./AC-Servo-Settings)
 
 Install [SimFeedback](./SimFeedback)
 
