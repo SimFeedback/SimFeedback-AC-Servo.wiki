@@ -6,8 +6,12 @@ SimFeedback supports the following games:
 * iRacing (60hz) by JamesClonk
 * Project Cars 1 and 2
 * Dirt Rally
+* F1 2018
+* DIRT4
 * RaceRoom
 * RFactor 2
+* no limits 2
+* DCS (alpha)
 * more to come ...
 
 Btw do you know, you can write your own [TelemetryProvider](./TelemetryProvider) for any game.
@@ -79,3 +83,5 @@ Plugin will be enabled by default.
 
 Source code is available [here](https://github.com/SimFeedback/SimFeedback-AC-Servo/tree/master/Src/RF2).
 
+### no limits 2
+no limits 2 needs a statup parameter `--telemetry`
