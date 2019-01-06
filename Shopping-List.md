@@ -14,7 +14,7 @@ _Supplier and URL are only for better definition and are only examples_
 | ball screw and nut  | type 1605 / length = 250mm | 4 | Modellbau-Letmathe | https://www.rc-letmathe.de/CNC-Mechanik/Kugelumlaufspindel-mit-Mutter-1605---verschiedene-Laengen |
 | fixed bearing | type FK12 | 4 | Modellbau-Letmathe | https://www.rc-letmathe.de/CNC-Mechanik/Festlagereinheit-FK12 |
 | linear bearing | type LMEK30UU | 4 | Dold | https://www.dold-mechatronik.de/Linearlager-mit-quadratischem-Flansch-30mm-LMEK30UU   https://www.ebay.de/itm/162415651574 |
-| shaft coupling | type 30L40 / size 10,0 - 16,0mm | 4 | Dold | https://www.dold-mechatronik.de/Wellenkupplung-XB-flexibel-D30L40-1000-1600mm |
+| shaft coupling | type 30L40 / size 10,0 - 16,0mm | 4 | Dold | <li>https://www.dold-mechatronik.de/Wellenkupplung-XB-flexibel-D30L40-1000-1600mm <li> https://de.aliexpress.com/item/Hohe-qualit-t-1-ST-CKE-D30L40-8-14mm-5-6-6-35-8-9-5/32859239574.html|
 | D-Sub cable | 25 pol / plug-plug | 4 | Reichelt | https://www.reichelt.de/d-sub-kabel-1-1-25-pol-stecker-stecker-1-8-m-2-0-m-ak-4010-p3997.html |
 | D-Sub breakoutboard |  | 4 | Amazon | https://www.amazon.de/dp/B01N5CBPQE |
 | Arduino Leonardo |  | 1 | Amazon  | https://www.amazon.de/dp/B008A36R2Y |
