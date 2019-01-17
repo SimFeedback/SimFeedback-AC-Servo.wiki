@@ -8,7 +8,7 @@ _Supplier and URL are only for better definition and are only examples_
 | Item | Details | Quantity | Supplier | URL |
 |---|---|---|---|---|
 | aluminium profile _Systemprofil K50_ |  length: 250mm Teile Nr. H950N1010z | 4  |  Kinetik | <https://www.kinetikmsystem.de/de/profilsystem/aluminiumprofile/k50-systemprofile-nut-10/2807/systemprofil-k50-n10-100x100-l-aluminium-natur-eloxiert.>  |
-| thread insert  | Teile Nr. H92RH10M8  | 32  | Kinetik   | http://kinetikmsystem.de/Aluprofil-Verbindungstechnik--profilverbindungstechnik--profilverbinder--montageverbinder--gelenke--schnellverbinder--klemmverbinder-/Reduzierhuelse-RH10-M8.html  |
+| thread insert  | Teile Nr. H92RH10M8  | 32  | Kinetik   | https://www.kinetikmsystem.de/de/detail/index/sArticle/3163/sCategory/424  |
 | slot nut  | K45/K50 (N10)-M8, einschwenkbar | 16+ | Kinetik  |  https://www.kinetikmsystem.de/de/profilsystem/befestigungselemente/nutensteine/2967/nutenstein-k45-k50-nut-10-einschwenkbar-feder?c=428 |
 | hollow shaft  | diameter = 30mm / length = 270mm / chamfer (both sides)  | 4  | Smalltec  | https://smalltec.de/de/wellenfuehrungen/praezisionswellen-fixlang/gehaertete-wellen/hohlwellen/Praezisions---Hohlwelle---30mm--C60-oder-100Cr6--Praezisionswelle----gehaertet--geschliffen--Toleranz-h7-1513.html  |
 | ball screw and nut  | type 1605 / length = 250mm | 4 | Modellbau-Letmathe | https://www.rc-letmathe.de/CNC-Mechanik/Kugelumlaufspindel-mit-Mutter-1605---verschiedene-Laengen |
