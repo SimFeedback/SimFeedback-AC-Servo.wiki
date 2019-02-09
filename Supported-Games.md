@@ -67,6 +67,17 @@ Edit hardware_settings_config.xml  in C:\Users\USERNAME\Documents\my games\DiRT 
 
 `<udp enabled="true" extradata="3" ip="127.0.0.1" port="20777" delay="1" />`
 
+***
+
+### F1 2018
+
+Go to game settings -> Telemetry Settings
+
+![Project Cars Setup 1](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/f12018-1.png)
+
+Enable UDP
+
+![Project Cars Setup 1](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/f12018-2.png)
 
 ***
 
