@@ -21,7 +21,7 @@ Step on every corner and then they will roll down if you are not sure if they ar
 2b. If ist no a Leonardo choose a different controller type
 3. press upload
 
-![Flashing Arduino](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/Flashard.png)
+![Flashing Arduino](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/FlashardV9.png)
 
 ### **_Choose the com port for your Arduino_**
 ![ComPort](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ComPort.png)
