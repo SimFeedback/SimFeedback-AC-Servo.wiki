@@ -1,16 +1,26 @@
 * `New Firmware for AC Servo which has to be used (ACServo_Leonardo_00_09_00.hex)`
 
-* `Multicontroller Support  `
+* `Multicontroller Support`
+
 * `If you plan to use your old Profiles you have to adjust speed / acceleration after "importing" 
 --------------> Go and adjust the global profile settings after the first start`
+
 * `Start / Stop timeout is now correct when changing profiles`
+
 * `Acceleration is now other way around -> to the right is faster, to the left slower `
+
 * `Min / Max Speed now is 0-100 `
+
 * `Copy & Paste effects from one profile to another profile (cross profile)`
+
 * `Switch the type (Pitch, Roll, Heave, …) of the effect by selecting using a Drop-down list`
+
 * `Change the telemetry key by choosing from a drop-down list`
+
 * `You can now disable the Tactile component by setting the Soundcard to “none”`
+
 * `New Effect Types ( Pitch Lowpass, Roll Lowpass, Motor 1-4, Trimotion Pitch, Trimotion Roll, Trimotion Traction Loss)`
+
 * `Extensions`
 
 
