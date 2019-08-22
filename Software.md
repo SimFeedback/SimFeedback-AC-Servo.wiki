@@ -10,6 +10,7 @@ Step on every corner and then they will roll down if you are not sure if they ar
 * Setup the Soundcard were the shaker is attached. At the moment we support only one. 
 * Press play and move the sliders, you will hear/notice if you have chosen the right one.
 * Mount it under your seat or direct to the seat or whereever you think it suits your needs :)
+** New in Version 9 is that you can choose NONE if you dont have one 
 
 ![Setup Shaker](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/SetupShaker.png)
 
