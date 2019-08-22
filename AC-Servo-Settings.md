@@ -25,3 +25,7 @@ Change and check these settings on all motors:
 `P114 = 10  - Feedforward Filter Time (ms)`
 
 `P115 = 100 - Gain %`
+
+Interesting if you need to change direction .... 
+
+`P97 - reverse the motor direction (0=ccw, 1=cw)`
