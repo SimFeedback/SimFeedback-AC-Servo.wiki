@@ -26,6 +26,9 @@ Change and check these settings on all motors:
 
 `P115 = 100 - Gain %`
 
-Interesting if you need to change direction .... 
+
+***
+
+Following is not needed when you just build 4 SFX but is interesting if you need to change direction .... like Belt Tensioner Roll or anything else 
 
 `P97 - reverse the motor direction (0=ccw, 1=cw)`
