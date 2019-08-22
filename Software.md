@@ -18,6 +18,7 @@ Step on every corner and then they will roll down if you are not sure if they ar
 1. First you have to flash a supplied Hex file to the Arduino which can communicate with the software 
 2. Choose correct com port and click Firmware
 2a. Browse to the hex file which you want flash (for example ACServo_Leonardo_00_09_0x.hex in the Firmware Folder) 
+2b. If ist no a Leonardo choose a different controller type
 3. press upload
 
 ![Flashing Arduino](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/Flashard.png)
