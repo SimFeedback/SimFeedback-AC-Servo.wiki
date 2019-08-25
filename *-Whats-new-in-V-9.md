@@ -24,7 +24,7 @@
 * `Extensions`
 
 
-Here is a screenshot for better? understanding :) right click and open in new tab to see it fullscreen ...
+Here are screenshots for better? understanding :) right click and open in new tab to see it fullscreen ...
 
 ![Changev9-1](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ChangeV9-1.png)
 
