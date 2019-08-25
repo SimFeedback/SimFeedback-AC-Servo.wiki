@@ -26,9 +26,11 @@
 
 Here are screenshots for better? understanding :) right click and open in new tab to see it fullscreen ...
 
+Expert Mode Profiles Page 
+
 ![Changev9-1](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ChangeV9-1.png)
 
-Second Controller
+Where is the second Controller ?
 
 ![Changev9-2](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ChangeV9-2.png)
 
