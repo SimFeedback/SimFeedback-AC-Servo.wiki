@@ -41,9 +41,9 @@ Setup Screen
 Extension Screen
 
 ![Changev9-4](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ChangeV9-4.png)
-Extensions shown (Big Thanks for doing that ! )
-1 - https://github.com/ffxf/sfb-web-ctrl
-2 - https://github.com/HoiHman/SFX-100-start-stop-buttonbox
+You can get the extensions shown here
+* 1 - https://github.com/ffxf/sfb-web-ctrl
+* 2 - https://github.com/HoiHman/SFX-100-start-stop-buttonbox
 
 
 
