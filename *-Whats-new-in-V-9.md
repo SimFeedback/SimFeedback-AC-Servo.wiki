@@ -1,6 +1,6 @@
 * `New Firmware for AC Servo which has to be used (ACServo_Leonardo_00_09_00.hex)`
 
-* `Multicontroller Support`
+* `Multicontroller Support (expert Mode)`
 
 * `If you plan to use your old Profiles you have to adjust speed / acceleration after "importing" 
 --------------> Go and adjust the global profile settings after the first start`
