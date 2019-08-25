@@ -24,6 +24,8 @@
 * `Extensions`
 
 
+Here a screenshot for better? Understanding :) Right click and save as to see it fullscreen ...
+
 ![Changev9-1](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ChangeV9-1.png)
 
 
