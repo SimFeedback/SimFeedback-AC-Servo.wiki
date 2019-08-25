@@ -38,6 +38,10 @@ Setup Screen
 
 ![Changev9-3](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ChangeV9-3.png)
 
+Extension Screen
+Extensions shown 
+https://github.com/HoiHman/SFX-100-start-stop-buttonbox
+https://github.com/ffxf/sfb-web-ctrl
 
 
 
