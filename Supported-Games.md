@@ -5,13 +5,19 @@ SimFeedback supports the following games:
 * iRacing (360hz)
 * iRacing (60hz) by JamesClonk
 * Project Cars 1 and 2
-* Dirt Rally
-* F1 2018
+* Dirt Rally 1 and 2
+* F1 2018, 2019
 * DIRT4
 * RaceRoom
 * RFactor 2
 * no limits 2
-* DCS (alpha)
+* DCS
+* KartKraft
+* Automobilista
+* RFactor 1
+* Forza Horizon 4
+* Forza Motorsport 7
+* Kart Racing Pro
 * more to come ...
 
 Btw do you know, you can write your own [TelemetryProvider](./TelemetryProvider) for any game.
@@ -99,3 +105,18 @@ Source code is available [here](https://github.com/SimFeedback/SimFeedback-AC-Se
 no limits 2 needs a statup parameter `--telemetry`
 
 Source Code is available [here](https://github.com/SimFeedback/SimFeedback-AC-Servo/tree/master/Src/NoLimits2).
+
+***
+
+### RFactor 1 / Automobilista
+RFactor 1 / Automobilista needs a game plugin to be installed.
+
+You can find it in `SimFeedback/ext/rf1/x86` for 32bit and `SimFeedback/ext/rf1/x64` for 64bit. 
+
+Copy the `Steam\steamapps\common\rFactor 1\Bin32\Plugins` or RF1SimFeedbackPlugin.dll to `Steam\steamapps\common\rFactor 1\Bin64\Plugins`.
+
+Plugin will be enabled by default.
+
+Source code is available [here](https://github.com/SimFeedback/SimFeedback-AC-Servo/tree/master/Src/RF1).
+
+***
