@@ -52,7 +52,7 @@ Activate your profile (right mouse click) and press the start button. Start your
 
 ***
 
-## Effects
+`## Profiles`
 We created some Profiles with the most common effects for the easy start to your motion experience.
 * **1 - Intensity**: increase / decrease the intensity of all the incoming gamedata, results in more or less motion
 * **2 - Smoothing**: increase / decrease the smoothness of all the incoming gamedata, results in smoother or rougher motion
@@ -63,7 +63,7 @@ We created some Profiles with the most common effects for the easy start to your
 
 ![Effects](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/effects.png)
 
-
+`## Effects`
 ***
 
 _**Tactile Effect**_ sends Data to a Shaker or buttkicker
