@@ -52,8 +52,8 @@ Activate your profile (right mouse click) and press the start button. Start your
 
 ***
 
-`## Profiles`
 We created some Profiles with the most common effects for the easy start to your motion experience.
+
 * **1 - Intensity**: increase / decrease the intensity of all the incoming gamedata, results in more or less motion
 * **2 - Smoothing**: increase / decrease the smoothness of all the incoming gamedata, results in smoother or rougher motion
 * **3 - Enabled**: Enables /disables the effect
@@ -71,13 +71,24 @@ _**Tactile Effect**_ sends Data to a Shaker or buttkicker
 _**Heave Effect**_ All four Actuators go synced up or down at the same time
 
 _**Pitch Effect**_ The two actuators in front go down (up) and the 2 in the back go up (down). Used in Pitch and Surge.
-
+_**Pitch Effect Low pass**_ The two actuators in front go down (up) and the 2 in the back go up (down). Used in Pitch and Surge. You can edit a value which defines 
 _**Roll Effect**_ The two actuators on the left go down (up) and the 2 on the right go up (down). Used in Roll / Sway
-
+_**Roll Effect Low Pass**_ The two actuators on the left go down (up) and the 2 on the right go up (down). Used in Roll / Sway. You can edit a value which defines 
 _**Traction Loss Effect**_ The two actuators on the left go down (up) and the 2 on the right go up (down). Used in Traction loss, some special behaviour on coming back ...
 
 _**Rumble(all)**_ Data like RPM will be available on all 4 actuators as vibrations 
 
+_**Motor1**_ You can send data to only one motor for example building a traction loss or belt tensioner with acservo
+_**Motor2**_ You can send data to only one motor for example building a traction loss or belt tensioner with acservo
+_**Motor3**_ You can send data to only one motor for example building a traction loss or belt tensioner with acservo
+_**Motor4**_ You can send data to only one motor for example building a traction loss or belt tensioner with acservo
+
+In the end one motor is turning left or right, what you move and how is up to you ....
+
+3 Actuators Setup: 1 Actuator in Front - 2 Actuators in the back
+_**3 Motor Pitch Effect**_ 
+_**3 Motor Roll Effect**_ 
+_**3 Motor Traction Loss Effect**_ 
 ***
 _**Example Effect and description of Values**_ 
 
