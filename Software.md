@@ -82,13 +82,13 @@ _**Traction Loss Effect**_ The two actuators on the left go down (up) and the 2 
 
 _**Rumble(all)**_ Data like RPM will be available on all 4 actuators as vibrations 
 
-_**Motor1**_ You can send data to only one motor for example building a traction loss or belt tensioner with acservo
+_**Motor1**_  You can send data to only one motor for example building a traction loss or belt tensioner with acservo
 
-_**Motor2**_ You can send data to only one motor for example building a traction loss or belt tensioner with acservo
+_**Motor2**_  You can send data to only one motor for example building a traction loss or belt tensioner with acservo
 
-_**Motor3**_ You can send data to only one motor for example building a traction loss or belt tensioner with acservo
+_**Motor3**_  You can send data to only one motor for example building a traction loss or belt tensioner with acservo
 
-_**Motor4**_ You can send data to only one motor for example building a traction loss or belt tensioner with acservo
+_**Motor4**_  You can send data to only one motor for example building a traction loss or belt tensioner with acservo
 
 In the end one motor is turning left or right, what you move and how is up to you ....
 
