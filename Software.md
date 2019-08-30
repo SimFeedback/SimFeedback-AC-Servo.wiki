@@ -63,7 +63,11 @@ We created some Profiles with the most common effects for the easy start to your
 
 ![Effects](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/effects.png)
 
-### ## Expert Mode
+
+***
+
+
+### Expert Mode
 ![Sliders Expert Mode](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ExpertSliders.png)
 
 * **Intensity** - Raise or lower the overall intenstity for every effect ..it amplifies the incoming data 
@@ -78,7 +82,6 @@ We created some Profiles with the most common effects for the easy start to your
 If Acceleration 100 it needs 100 steps to get to max speed, If 50 it needs 50 steps ...  so the smaller Value the more aggressive motion 
 
 ## Effects
-***
 
 _**Tactile Effect**_ sends Data to a Shaker or buttkicker
 
