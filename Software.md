@@ -63,7 +63,21 @@ We created some Profiles with the most common effects for the easy start to your
 
 ![Effects](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/effects.png)
 
-`## Effects`
+### ## Expert Mode
+![Sliders Expert Mode](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ExpertSliders.png)
+
+* **Intensity** - Raise or lower the overall intenstity for every effect ..it amplifies the incoming data 
+* **Smoothness** - if checked, Raise or lower the overall smoothness for every effect. Not checked -> no smoothing ..
+* **Acceleration in V8 ** - Version V8 -> Value defines how much steps to go from min Speed to max Speed 
+**more to the left -> FASTER**
+* **Acceleration in V9** - Version V9 -> Value defines how much steps to go from min Speed to max Speed 
+**more to the right -> FASTER**
+* **Min Speed** - Minimum Speed with which the acceleration begins  
+* **Max Speed** - Maximum Speed when the acceleration reached the target
+
+If Acceleration 100 it needs 100 steps to get to max speed, If 50 it needs 50 steps ...  so the smaller Value the more aggressive motion 
+
+## Effects
 ***
 
 _**Tactile Effect**_ sends Data to a Shaker or buttkicker
@@ -120,16 +134,4 @@ _**Example Effect and description of Values**_
 * **Controller ID.** - Controller # used 
 * **Intensity** - Value give by the Intesity Slider
 
-## Expert Mode
-![Sliders Expert Mode](https://github.com/SimFeedback/SimFeedback-AC-Servo/blob/master/Docs/ExpertSliders.png)
 
-* **Intensity** - Raise or lower the overall intenstity for every effect ..it amplifies the incoming data 
-* **Smoothness** - if checked, Raise or lower the overall smoothness for every effect. Not checked -> no smoothing ..
-* **Acceleration in V8 ** - Version V8 -> Value defines how much steps to go from min Speed to max Speed 
-**more to the left -> FASTER**
-* **Acceleration in V9** - Version V9 -> Value defines how much steps to go from min Speed to max Speed 
-**more to the right -> FASTER**
-* **Min Speed** - Minimum Speed with which the acceleration begins  
-* **Max Speed** - Maximum Speed when the acceleration reached the target
-
-If Acceleration 100 it needs 100 steps to get to max speed, If 50 it needs 50 steps ...  so the smaller Value the more aggressive motion 
