@@ -1,4 +1,6 @@
-* `New Firmware for AC Servo which has to be used (ACServo_Leonardo_00_09_00.hex)`
+https://github.com/SimFeedback/SimFeedback-AC-Servo/releases/tag/00_09_08
+
+* `You must use the new Firmware for AC Servo (ACServo_Leonardo_00_09_xx.hex)` 
 
 * `Multicontroller Support (expert Mode)`
 
