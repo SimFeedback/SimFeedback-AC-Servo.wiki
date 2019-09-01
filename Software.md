@@ -89,11 +89,11 @@ _**Heave Effect**_ All four Actuators go synced up or down at the same time
 
 _**Pitch Effect**_ The two actuators in front go down (up) and the 2 in the back go up (down). Used in Pitch and Surge.
 
-_**Pitch Effect Low pass**_ The two actuators in front go down (up) and the 2 in the back go up (down). Used in Pitch and Surge. You can edit a value which defines 
+_**Pitch Effect Low pass**_ The two actuators in front go down (up) and the 2 in the back go up (down). Used in Pitch and Surge. You can edit the value in small steps, begin with small steps with changing from 0.1 - 0.2 
 
 _**Roll Effect**_ The two actuators on the left go down (up) and the 2 on the right go up (down). Used in Roll / Sway
 
-_**Roll Effect Low Pass**_ The two actuators on the left go down (up) and the 2 on the right go up (down). Used in Roll / Sway. You can edit a value which defines 
+_**Roll Effect Low Pass**_ The two actuators on the left go down (up) and the 2 on the right go up (down). Used in Roll / Sway. You can edit the value in small steps, begin with small steps with changing from 0.1 - 0.2 
 
 _**Traction Loss Effect**_ The two actuators on the left go down (up) and the 2 on the right go up (down). Used in Traction loss, some special behaviour on coming back ...
 
