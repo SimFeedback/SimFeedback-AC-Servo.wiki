@@ -18,6 +18,13 @@ SimFeedback supports the following games:
 * Forza Horizon 4
 * Forza Motorsport 7
 * Kart Racing Pro
+
+* BeamNG.drive by Pezza
+* Euro Truck Simulator 2 / ETS2 by Pezza
+* GTA-V by Pezza
+* IL-2 Sturmovik by Pezza
+* War Thunder by Pezza
+* Richard Burns Rally / RBR by WorkerBee
 * more to come ...
 
 Btw do you know, you can write your own [TelemetryProvider](./TelemetryProvider) for any game.
@@ -36,7 +43,7 @@ Source Code is available [here](https://github.com/SimFeedback/SimFeedback-AC-Se
 
 ### iRacing (360hz) standard telemtry provider
 
-Edit app.ini in C:\Users\USERNAME\Documents\iRacing.
+Edit app.ini in C:\Users\USERNAME\Documents\iRacing\app.ini 
 
 `irsdkEnableMem=1                        	; enable memory based telemetry`
 
@@ -47,6 +54,8 @@ Edit app.ini in C:\Users\USERNAME\Documents\iRacing.
 
 ### iRacing (60hz) provided by JamesClonk  
 https://github.com/JamesClonk/iR60TelemetryProvider
+
+Edit app.ini in C:\Users\USERNAME\Documents\iRacing\app.ini 
 
 `irsdkEnableMem=1                        	; enable memory based telemetry`
 
@@ -120,3 +129,34 @@ Plugin will be enabled by default.
 Source code is available [here](https://github.com/SimFeedback/SimFeedback-AC-Servo/tree/master/Src/RF1).
 
 ***
+
+### BeamNG.drive by Pezza
+See https://github.com/PHARTGAMES/BeamNGSimFeedback
+
+***
+
+### Euro Truck Simulator 2 / ETS2 by daCuJo
+See https://github.com/ashupp/ETS2TelemetryProvider
+
+***
+
+### GTA-V by Pezza
+See https://github.com/PHARTGAMES/GTA5SimFeedback
+
+***
+
+### IL-2 Sturmovik by Pezza
+See https://github.com/PHARTGAMES/IL2SimFeedback
+
+***
+
+### War Thunder by Pezza
+See https://github.com/PHARTGAMES/WarThunderSimFeedback
+
+***
+
+### Richard Burns Rally / RBR by WorkerBee
+See http://www.ly-racing.de/viewtopic.php?t=7878
+
+***
+
